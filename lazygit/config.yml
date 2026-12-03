@@ -4,13 +4,13 @@ promptToReturnFromSubprocess: false
 gui:
   theme:
     selectedLineBgColor:
-      - '#EDDEB5'
+      - '#D7D7AF'
     cherryPickedCommitBgColor:
       - reverse
-  authorColors:
-    '*': '#B47109'
+    authorColors:
+      '*': '#B47109'
   showFileTree: false
-  useHunkModeInStagingView: false
+  useHunkModeInDiffView: false
 git:
   branchLogCmd: "git log --graph"
   diffRenderers:
